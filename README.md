@@ -23,7 +23,7 @@
 
 - 🎓 Final-year Applied Bachelor (**D4**) student in **Software Engineering** at **Politeknik Negeri Indramayu**.
 - 💻 **Core Engineering:** Building production-ready full-stack web & cross-platform applications with **Laravel**, **React**, and **Flutter**, backed by secure API design.
-- 🔍 **Research & AI:** Exploring **YOLOv8 Keypoint Detection** for real-time document scanning (Undergraduate Thesis), crowd/visitor analytics, and nature-inspired metaheuristic optimization algorithms.
+- 🔍 **Research & AI:** Published & active research on **Graph Algorithms (A*, Dijkstra) vs. Reinforcement Learning** in web-based shortest-path simulation (Undergraduate Thesis), **YOLOv8** crowd/visitor analytics, and hybrid metaheuristic optimization.
 - 🚀 **Current Projects:** Developing **EasyPray** (Quran & Hadith Web Application) and an **Integrated POS System** powered by ABC Inventory Analysis & YOLOv8 Computer Vision.
 
 ---
