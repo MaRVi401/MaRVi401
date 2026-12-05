@@ -4,7 +4,7 @@
 
 <h3 align="center">Hi 👋, I'm Ahmad Yassin (YSS)</h3>
 <p align="center">
-  Full Stack Software Engineer based in West Java, Indonesia, specializing in scalable web architectures, RESTful APIs, and applied Computer Vision.
+  Full Stack Software Engineer based in West Java, Indonesia. <br> Specializing in scalable web architectures, RESTful APIs, and applied Computer Vision.
 </p>
 
 <p align="center">
